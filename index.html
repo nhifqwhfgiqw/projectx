@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>LuxStay Brest | 5⭐ Премиум Гостиница & SPA</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏨</text></svg>">
+</head>
+<body>
+  <div class="custom-cursor"></div>
+  <div class="scroll-progress"></div>
+  <div class="scroll-top" onclick="scrollToTop()"><i class="fas fa-arrow-up"></i></div>
+
+  <header id="header">
+    <div class="header-bg"></div>
+    <nav class="container">
+      <div class="logo-wrapper">
+        <div class="logo-icon">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16 2L4 9L16 16L28 9L16 2Z" stroke="url(#grad)" stroke-width="1.5" fill="url(#grad)" fill-opacity="0.2"/>
+            <path d="M4 9V23L16 30L28 23V9" stroke="url(#grad)" stroke-width="1.5" fill="none"/>
+            <path d="M16 16V30" stroke="url(#grad)" stroke-width="1.5"/>
+            <defs>
+              <linearGradient id="grad" x1="4" y1="2" x2="28" y2="30" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#C4A747"/>
+                <stop offset="1" stop-color="#E8D5A4"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <h1>LUX<span>STAY</span></h1>
+          <div class="logo-line"></div>
+          <p>BREST</p>
+        </div>
+      </div>
+      
+      <ul class="nav-links">
+        <li><a href="#home" class="nav-link active"><span>00</span> Главная</a></li>
+        <li><a href="#about" class="nav-link"><span>01</span> О нас</a></li>
+        <li><a href="#rooms" class="nav-link"><span>02</span> Номера</a></li>
+        <li><a href="#gallery" class="nav-link"><span>03</span> Галерея</a></li>
+        <li><a href="#features" class="nav-link"><span>04</span> Услуги</a></li>
+        <li><a href="#testimonials" class="nav-link"><span>05</span> Отзывы</a></li>
+      </ul>
+      
+      <div class="nav-actions">
+        <a href="#contact" class="book-btn">
+          <span>Забронировать</span>
+          <i class="fas fa-arrow-right"></i>
+        </a>
+        <div class="mobile-menu" onclick="toggleMobileMenu()">
+          <div class="menu-line"></div>
+          <div class="menu-line"></div>
+          <div class="menu-line"></div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-bg-slider">
+      <div class="slide active" style="background-image: url('https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80')"></div>
+      <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1584132967335-0a3d7d8a1f3f?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80')"></div>
+      <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80')"></div>
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-line"></span>
+        <span>EST. 2026</span>
+        <span class="badge-line"></span>
+      </div>
+      <h1 class="hero-title">
+        <span class="title-line">Изысканный отдых</span>
+        <span class="title-main">LuxStay Brest</span>
+      </h1>
+      <p class="hero-description">5-звездочная гостиница премиум-класса в сердце Бреста. Европейский сервис, атмосфера роскоши и безупречный комфорт.</p>
+      <div class="hero-stats">
+        <div class="stat">
+          <div class="stat-number">9.8</div>
+          <div class="stat-label">Рейтинг</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <div class="stat-number">120+</div>
+          <div class="stat-label">Номеров</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <div class="stat-number">24/7</div>
+          <div class="stat-label">Сервис</div>
+        </div>
+      </div>
+      <div class="hero-buttons">
+        <button onclick="showModal()" class="btn-primary">
+          <span>Забронировать номер</span>
+          <i class="fas fa-gem"></i>
+        </button>
+        <button onclick="scrollTo('rooms')" class="btn-secondary">
+          <span>Исследовать номера</span>
+          <i class="fas fa-arrow-down"></i>
+        </button>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-text">SCROLL</div>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <section id="about" class="about section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-images">
+          <div class="about-img-main">
+            <img src="https://images.pexels.com/photos/258154/pexels-photo-258154.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Hotel Lobby">
+            <div class="img-glow"></div>
+          </div>
+          <div class="about-img-small">
+            <img src="https://images.pexels.com/photos/261169/pexels-photo-261169.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Restaurant">
+          </div>
+        </div>
+        <div class="about-content">
+          <div class="section-badge">О нашей гостинице</div>
+          <h2 class="section-title">Где роскошь встречает <span class="gold">гостеприимство</span></h2>
+          <p class="about-text">LuxStay Brest — это первый 5-звездочный отель в Бресте, сочетающий европейский сервис с белорусским гостеприимством. 120 современных номеров, ресторан высокой кухни от шеф-повара Michelin и крупнейший SPA-комплекс в регионе.</p>
+          <div class="about-features">
+            <div class="about-feature">
+              <i class="fas fa-building"></i>
+              <div>
+                <h4>120 номеров</h4>
+                <p>от 120 BYN / сутки</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <i class="fas fa-utensils"></i>
+              <div>
+                <h4>Ресторан Gourmet</h4>
+                <p>Шеф Michelin</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <i class="fas fa-spa"></i>
+              <div>
+                <h4>SPA & Wellness</h4>
+                <p>2000 м² релакса</p>
+              </div>
+            </div>
+          </div>
+          <button class="btn-about" onclick="scrollTo('contact')">
+            <span>Узнать больше</span>
+            <i class="fas fa-long-arrow-alt-right"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="rooms" class="rooms section">
+    <div class="container">
+      <div class="section-badge">Премиум размещение</div>
+      <h2 class="section-title">Наши <span class="gold">номера</span></h2>
+      <div class="filters">
+        <button class="filter-btn active" data-price="all">Все номера</button>
+        <button class="filter-btn" data-price="budget">Классика</button>
+        <button class="filter-btn" data-price="premium">Премиум</button>
+        <button class="filter-btn" data-price="suite">Сьюты</button>
+      </div>
+      <div class="search-wrapper">
+        <i class="fas fa-search"></i>
+        <input type="text" id="search" placeholder="Поиск номера...">
+      </div>
+      <div id="rooms-grid" class="rooms-grid"></div>
+      <div class="load-more" onclick="loadMoreRooms()">
+        <span>Показать еще</span>
+        <i class="fas fa-arrow-down"></i>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" class="gallery section">
+    <div class="container">
+      <div class="section-badge">Визуальное вдохновение</div>
+      <h2 class="section-title">Фотогалерея</h2>
+      <div class="gallery-grid" id="gallery-grid">
+        <!-- Gallery will be populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="features section">
+    <div class="container">
+      <div class="section-badge">Эксклюзивные удобства</div>
+      <h2 class="section-title">Наши <span class="gold">услуги</span></h2>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fas fa-spa"></i></div>
+          <h3>SPA-центр премиум</h3>
+          <p>Сауны, хаммам, массажные кабинеты и крытый бассейн с подогревом.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fas fa-dumbbell"></i></div>
+          <h3>Фитнес-клуб 24/7</h3>
+          <p>Современное оборудование, персональные тренировки и йога-зал.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fas fa-wine-glass-alt"></i></div>
+          <h3>Винный бар</h3>
+          <p>Коллекция из 200 сортов вин, авторские коктейли и живая музыка.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fas fa-car"></i></div>
+          <h3>Премиум трансфер</h3>
+          <p>Встреча в аэропорту, Mercedes S-Class и экскурсионные туры.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="testimonials" class="testimonials section">
+    <div class="container">
+      <div class="section-badge">Отзывы гостей</div>
+      <h2 class="section-title">Что говорят <span class="gold">о нас</span></h2>
+      <div class="testimonials-slider" id="testimonials-slider">
+        <div class="testimonial-card">
+          <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+          <p>"Лучший отель в Бресте! Персонал превзошел все ожидания, номера роскошные, а спа-центр просто волшебный."</p>
+          <div class="testimonial-author">
+            <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="avatar">
+            <div>
+              <h4>Анна Ковальчук</h4>
+              <div class="rating">★★★★★</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+          <p>"Невероятный уровень сервиса. Ресторан Gourmet — это отдельный вид искусства. Рекомендую всем!"</p>
+          <div class="testimonial-author">
+            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="avatar">
+            <div>
+              <h4>Дмитрий Соколов</h4>
+              <div class="rating">★★★★★</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+          <p>"Потрясающий вид из номера, безупречная чистота и очень вкусные завтраки. Спасибо за чудесный отдых!"</p>
+          <div class="testimonial-author">
+            <img src="https://randomuser.me/api/portraits/women/45.jpg" alt="avatar">
+            <div>
+              <h4>Елена Морозова</h4>
+              <div class="rating">★★★★★</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact section">
+    <div class="container">
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <div class="section-badge">Свяжитесь с нами</div>
+          <h3>LuxStay Brest</h3>
+          <p><i class="fas fa-map-marker-alt"></i> г. Брест, ул. Московская, 123</p>
+          <p><i class="fas fa-phone-alt"></i> +375 (29) 123-45-67</p>
+          <p><i class="fas fa-envelope"></i> info@luxstay.by</p>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-telegram"></i></a>
+            <a href="#"><i class="fab fa-vk"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="contact-form">
+          <h3>Остались вопросы?</h3>
+          <form id="callback-form">
+            <input type="text" placeholder="Ваше имя" required>
+            <input type="tel" placeholder="Телефон" required>
+            <textarea rows="4" placeholder="Ваше сообщение"></textarea>
+            <button type="submit" class="btn-primary">
+              <span>Отправить сообщение</span>
+              <i class="fas fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <h3>LUX<span>STAY</span></h3>
+          <p>Премиум гостиница в Бресте</p>
+        </div>
+        <div class="footer-copyright">
+          <p>© 2026 LuxStay Brest. Все права защищены.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div id="booking-modal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="hideModal()">&times;</span>
+      <h2><i class="fas fa-gem"></i> Бронирование номера</h2>
+      <form id="booking-form">
+        <input type="text" id="guest-name" placeholder="Ваше имя" required>
+        <input type="tel" id="guest-phone" placeholder="Телефон" required>
+        <select id="room-select" required></select>
+        <button type="submit" class="btn-primary full-width">Забронировать сейчас</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
